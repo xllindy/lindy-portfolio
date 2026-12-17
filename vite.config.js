@@ -1,2 +1,2 @@
 import {defineConfig} from 'vite';
-export default defineConfig({base:'./',server:{allowedHosts:['terminal.local']}});
+export default defineConfig({base:"/lindy-portfolio",server:{allowedHosts:['terminal.local']}});
